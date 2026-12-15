@@ -1,0 +1,3 @@
+[submodule "arboretum"]
+	path = arboretum
+	url = https://bitbucket.org/gbdi/arboretum.git
